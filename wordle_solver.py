@@ -1,6 +1,6 @@
 def main():
     full_word_list = []
-    with open("word_list.txt") as f:
+    with open("wordle_word_list.txt") as f:
         full_word_list = [line.rstrip('\n') for line in f]
     word_list = full_word_list
 
@@ -61,6 +61,7 @@ def main():
 
             candidate_word_list.append(cw)
 
+        print(candidate_word_list)
         word_list = candidate_word_list
         attempt += 1
 
